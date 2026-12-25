@@ -1,0 +1,1288 @@
+{
+  "schemaVersion": 2,
+  "generated": "2026-12-02T06:45:08Z",
+  "addons": [
+    {
+      "type": "plugin",
+      "slug": "ai-agent-claude",
+      "addonId": "com.itsaky.androidide.plugins.aiagentclaude",
+      "name": "AI Agent Claude",
+      "version": "1.0.0",
+      "summary": "Use Anthropic's Claude as the AI backend for the Agent. Requires the AI Core addon and a Claude API key.",
+      "description": "Connects the AI Core Agent to Anthropic's Claude API with your own API key, billed to your Claude Console account. The Agent's tools are declared to Claude directly, so it reads and edits your project through structured calls. Prompts and any file contents the Agent sends go to Anthropic.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "agent",
+        "claude"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.42",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-agent-claude.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-agent-claude-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-agent-claude.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Agent-Claude",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-agent-claude.cgp",
+        "sha256": "ce9f9fa0e662796b9d8c1119b8fef0e6a6bcca338b1a1e2d093441f6d803e582",
+        "size": 10229018
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-agent-claude-src.tar.gz",
+        "sha256": "9956396f37f1c9d0407706d36abe7857e1d349518aeafd8a46822d98b849a788",
+        "size": 640328
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ai-agent-gemini",
+      "addonId": "com.itsaky.androidide.plugins.aiagentgemini",
+      "name": "AI Agent Gemini",
+      "version": "1.1.0",
+      "summary": "Use Google Gemini as the AI backend for the Agent. Requires the AI Core addon and a Gemini API key.",
+      "description": "Connects the AI Core Agent and the other AI addons to Google's Gemini API with your own API key. Prompts and any file contents the Agent sends go to Google.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "agent",
+        "gemini"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.42",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-agent-gemini.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-agent-gemini-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-agent-gemini.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Agent-Gemini",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-agent-gemini.cgp",
+        "sha256": "9bfac4c22c2a29168506be7acab4520773c0eaa90aaa8ae3215db070b1dbdda5",
+        "size": 10158853
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-agent-gemini-src.tar.gz",
+        "sha256": "f4890882d8e2bee4995df11f3201227437de989ff608ede0b83b5af861af709f",
+        "size": 609144
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ai-agent-local",
+      "addonId": "com.itsaky.androidide.plugins.aiagentlocal",
+      "name": "AI Agent Local",
+      "version": "1.1.0",
+      "summary": "Run AI models on your device, with no internet connection. Requires the AI Core addon and a 64-bit ARM device.",
+      "description": "Runs GGUF models on the device with llama.cpp and serves them to the AI Core Agent and the other AI addons. It asks for no network permission, so your prompts and code never leave the device.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "agent",
+        "offline",
+        "local"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.42",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-agent-local.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-agent-local-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-agent-local.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Agent-Local",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-agent-local.cgp",
+        "sha256": "9cbc1e80685810b60cdfd200682c2db0c9b12115e8f19f35916c182cd3f664fe",
+        "size": 17474805
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-agent-local-src.tar.gz",
+        "sha256": "2b5c3ee92a5e2c13b3fe491dde1a4843dd3cad62ac38dd8559607c25bfe275e3",
+        "size": 4627712
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ai-agent-mcp",
+      "addonId": "com.itsaky.androidide.plugins.aiagentmcp",
+      "name": "AI Agent MCP",
+      "version": "1.1.0",
+      "summary": "Give the Agent tools from Model Context Protocol (MCP) servers. Requires the AI Core addon and an AI backend.",
+      "description": "Connects to MCP servers you configure and adds the tools they offer to the AI Core Agent, next to its own. Each tool starts switched off until you enable it. When the Agent calls a tool, the arguments it chose, which can include your code, are sent to the MCP server that offers that tool. This addon adds tools, not a model, so you still need an AI backend.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "agent",
+        "mcp"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.42",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-agent-mcp.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-agent-mcp-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-agent-mcp.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Agent-MCP",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-agent-mcp.cgp",
+        "sha256": "35aa966b1b1dd18eb6fa69e7d5d1a2930ac4e17c758c7ff08354ab264104b722",
+        "size": 10221388
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-agent-mcp-src.tar.gz",
+        "sha256": "3beefd7cc868495b290a8473f2ba8ee1ceda13d67f9eadbb93ea7bac2c2ddbb5",
+        "size": 603059
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ai-agent-openai",
+      "addonId": "com.itsaky.androidide.plugins.aiagentopenai",
+      "name": "AI Agent OpenAI",
+      "version": "1.1.0",
+      "summary": "Use OpenAI or a compatible server as the AI backend. Requires the AI Core addon and, for most servers, an API key.",
+      "description": "Connects the AI Core Agent and the other AI addons to any server that speaks the OpenAI chat completions API: OpenAI itself, OpenRouter, or a local Ollama, LM Studio or llama-server. Set the server URL and, where needed, an API key. Prompts and any file contents the Agent sends go to that server.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "agent",
+        "openai"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.42",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-agent-openai.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-agent-openai-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-agent-openai.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Agent-OpenAI",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-agent-openai.cgp",
+        "sha256": "d478f49adcc86269f8a69d723afb8a18678fee9b5549d05a5dfdbcfb5c7b4605",
+        "size": 10298745
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-agent-openai-src.tar.gz",
+        "sha256": "cc1cda54edc8abc22f699a07b219f98096cad7986656de9db731639c1ae5fafd",
+        "size": 661474
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ai-code-suggestions",
+      "addonId": "com.itsaky.androidide.plugins.aicodesuggestions",
+      "name": "AI Code Suggestions",
+      "version": "1.1.0",
+      "summary": "Inline code completions as you type. Requires the AI Core addon and an AI backend.",
+      "description": "Adds grey ghost text to the editor that completes the line you are writing. It runs no model itself: AI Core sends the code before the cursor to the AI backend you select, which runs on the device or sends it to that backend's cloud service.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "completion",
+        "editor"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.17",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-code-suggestions.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-code-suggestions-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-code-suggestions.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Code-Suggestions",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-code-suggestions.cgp",
+        "sha256": "4f854e45b8b7b0cdd5f4c665f3048b7bbe6c769431e8207b319b66790e47d27e",
+        "size": 9785792
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-code-suggestions-src.tar.gz",
+        "sha256": "f3da3b8f6d653f5b7842b1de7763cfe855472f81c7ecd450926506b1489a5980",
+        "size": 535180
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ai-core",
+      "addonId": "com.itsaky.androidide.plugins.aicore",
+      "name": "AI Core",
+      "version": "3.7.1",
+      "summary": "An AI Agent that reads, searches and edits your project. Required by every AI addon, and needs one AI backend addon.",
+      "description": "Adds an Agent chat tab that can read, search and edit the open project, asking for your approval before it changes anything. It also routes requests from other AI addons, such as Code Suggestions, Speech to Text and Vector Search, to a model. AI Core runs no model itself: install at least one backend, such as AI Agent Local, Gemini, OpenAI or Claude. Prompts and any file contents the Agent sends go to the backend you select: they stay on the device with AI Agent Local, and go to that provider's service with a cloud backend.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "agent",
+        "chat",
+        "core"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.42",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-core.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-core-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-core.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Core",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-core.cgp",
+        "sha256": "4846d9dd4cff8f67e48622d3c1da6ffa80606a1a6c5253d13f78241c211dfb64",
+        "size": 11703052
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-core-src.tar.gz",
+        "sha256": "3372f69e0ee350bfe755f8aae9c65d543d0415dc3b76d48e3c9856ba4b4bbeb1",
+        "size": 1027480
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ai-literacy-course",
+      "addonId": "org.appdevforall.ailiteracycourse",
+      "name": "AI Literacy Course",
+      "version": "1.1.0",
+      "summary": "An offline \"Introduction to AI\" course: 26 lesson videos, activities, and teacher resources.",
+      "description": "An offline \"Introduction to AI\" course from Learn AI Anywhere: 26 lesson videos plus interactive activities, the NeuroPocket app, and teacher resources. Everything runs fully offline inside Code on the Go \u2014 no internet required.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "education",
+        "ai",
+        "course",
+        "offline"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/ai-literacy-course.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ai-literacy-course-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ai-literacy-course.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/AI-Literacy-Course",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ai-literacy-course.cgp",
+        "sha256": "340ebb050961c3df3a25b4d044aebb2ab4056f378fc1db1a57b0850db4a513f2",
+        "size": 123751772
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ai-literacy-course-src.tar.gz",
+        "sha256": "c7d36de653f3a30de7824b0b349bbd4d13c3943b621f00b3ea340c338a513318",
+        "size": 549155
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "apk-analyzer",
+      "addonId": "com.example.apkanalyzer",
+      "name": "APK Analyzer",
+      "version": "1.0.0",
+      "summary": "Inspects the structure of an APK file inside the editor.",
+      "description": "Opens an APK and shows what is inside it: the manifest, the resources, the DEX classes, and the signing information. You do not need a desktop tool to look into a build.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "apk",
+        "analysis",
+        "build"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/apk-analyzer.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/apk-analyzer-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/apk-analyzer.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/APK-Analyzer",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/apk-analyzer.cgp",
+        "sha256": "d9e46565ff4ae48ad6392ac59a2a8e8f85e92ee076edacc7cf41999b409a98a0",
+        "size": 4544827
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/apk-analyzer-src.tar.gz",
+        "sha256": "b5c06371431bcbd6a43a7f033fe7e333f5cddfe69255df71fae8365829daae50",
+        "size": 523228
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "bookshelf",
+      "addonId": "org.appdevforall.bookshelfplugin",
+      "name": "Bookshelf",
+      "version": "1.0.0",
+      "summary": "Offline reference textbooks inside the in-app help.",
+      "description": "Adds a shelf of reference books to the Code on the Go help system. The books are stored on the device, so they work with no network.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "docs",
+        "reference",
+        "offline"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.22",
+      "iconUrl": "https://addons.appdevforall.org/p/bookshelf.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/bookshelf-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/bookshelf.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Bookshelf",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/bookshelf.cgp",
+        "sha256": "30db6024af10cc55b17e850e39be09873e6376a7479ce7cbfa7dc6aa80e3a098",
+        "size": 21029616
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/bookshelf-src.tar.gz",
+        "sha256": "fb6ac9a17302b15a3860a380cfdff62b9d710101e6d3fa52ad6645432dbbd150",
+        "size": 20879503
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "build-animation",
+      "addonId": "org.appdevforall.buildanimation",
+      "name": "Build Animation",
+      "version": "1.0.0",
+      "summary": "Animates a toolbar icon while your app builds.",
+      "description": "A wrench rocks on the editor toolbar while Gradle works, then a tick or a cross shows whether the build passed. When nothing is building the icon is greyed out.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "build",
+        "fun",
+        "notification"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.29",
+      "iconUrl": "https://addons.appdevforall.org/p/build-animation.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/build-animation-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/build-animation.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Build-Animation",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/build-animation.cgp",
+        "sha256": "a5d5c16c841812fe77b8213b46f6e6734a59f6a0f5b461468a61bdc69d452e2a",
+        "size": 693571
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/build-animation-src.tar.gz",
+        "sha256": "b3387bc6e253470b78e4bea6c6b3aa65c21e2165ce0278d546136a075f98a015",
+        "size": 529048
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "client-time-tracker",
+      "addonId": "com.appdevforall.contractor.plugin",
+      "name": "Client Time Tracker",
+      "version": "1.0.0",
+      "summary": "Tracks billable time for each project and creates invoices.",
+      "description": "Records how long you work on each project and turns those records into an invoice. Useful when you write code for clients from the device.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "time",
+        "invoicing",
+        "productivity"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/client-time-tracker.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/client-time-tracker-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/client-time-tracker.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Client-Time-Tracker",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/client-time-tracker.cgp",
+        "sha256": "a41de7166a924cd720f9a79270b4ee2aa41a035f6bc36d3933d5f9991366db1e",
+        "size": 5663750
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/client-time-tracker-src.tar.gz",
+        "sha256": "6b1b5dc04a45f6c660898e9b9f2d31dad815e37ea67c6572e2f1267e4459e2c3",
+        "size": 617410
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "code-together",
+      "addonId": "com.appdevforall.pair.plugin",
+      "name": "Code Together",
+      "version": "1.0.1",
+      "summary": "Pair programming between two devices on the same network.",
+      "description": "Two people edit the same file at the same time, over WiFi, with live cursors. There is no server and nothing leaves the local network.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "collaboration",
+        "pair-programming",
+        "network"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.32",
+      "iconUrl": "https://addons.appdevforall.org/p/code-together.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/code-together-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/code-together.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Code-Together",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/code-together.cgp",
+        "sha256": "052cb7c924335002083816d96969677d9c9b4df69c33fa4fca46fe3018544f69",
+        "size": 6736216
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/code-together-src.tar.gz",
+        "sha256": "f57d44c330f9ed75e443592941b3c8917b44a46c4a88642c8f295464415c9fe9",
+        "size": 690835
+      }
+    },
+    {
+      "type": "template",
+      "slug": "custom-keyboard",
+      "addonId": "org.appdevforall.customkeyboard",
+      "name": "Custom Keyboard",
+      "version": "1.0.0",
+      "summary": "Adds a starter project for building an Android keyboard in your own language.",
+      "description": "Installs a Custom Keyboard template on the New Project screen. It creates a working Android keyboard: the input method service, a key view with long-press alternatives, shift and symbols pages, and a setup screen that walks the user through turning it on. Each language is a JSON file you edit, with no code changes, so a keyboard for a language Android does not cover is a matter of writing its layout. It ships with English and Hindi layouts, and every key can type several code points, which scripts such as Devanagari need for conjuncts.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "keyboard",
+        "input-method",
+        "languages",
+        "kotlin",
+        "templates"
+      ],
+      "author": {
+        "name": "James Turner",
+        "url": ""
+      },
+      "minAppVersion": "26.40",
+      "iconUrl": "https://addons.appdevforall.org/p/custom-keyboard.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/custom-keyboard-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/custom-keyboard.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/templates/Custom-Keyboard",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/custom-keyboard.cgt",
+        "sha256": "111d2c9d73cbbd7abec0cf57fa5d8fb972705ac3c28bcb72b41e0a39d0d28607",
+        "size": 216614
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "favorite-snippets",
+      "addonId": "org.appdevforall.favoritesnippets",
+      "name": "Favorite Snippets",
+      "version": "1.0.0",
+      "summary": "Saves your own code snippets and inserts them in the editor.",
+      "description": "Keeps a personal library of code fragments. Save a block once, then insert it into any file from the editor.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "snippets",
+        "editor",
+        "productivity"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.36",
+      "iconUrl": "https://addons.appdevforall.org/p/favorite-snippets.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/favorite-snippets-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/favorite-snippets.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Favorite-Snippets",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/favorite-snippets.cgp",
+        "sha256": "c56e094488b7dbdecde1a6b27e2d4767af5c14fbbd9dceda79f170469fa8a091",
+        "size": 4592835
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/favorite-snippets-src.tar.gz",
+        "sha256": "9c648d83deeca6cf6ef10feda705a22f84d7666bb5100ae28c9a3d3a1a9b746f",
+        "size": 526442
+      }
+    },
+    {
+      "type": "template",
+      "slug": "flutter-starter-kit",
+      "addonId": "org.appdevforall.flutterstarterkit",
+      "name": "Flutter Starter Kit",
+      "version": "1.0.0",
+      "summary": "Adds five Flutter starter projects to the New Project screen.",
+      "description": "Installs Flutter project templates so you can start a Flutter app from the New Project screen instead of building the structure by hand. Five starters, one for each state-management approach: plain setState, BLoC, Provider, GetX and Riverpod. Contributed to Code on the Go by RJ Ali, from an original idea by Raju Kumar.",
+      "origin": "community",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "flutter",
+        "templates",
+        "dart"
+      ],
+      "author": {
+        "name": "RJ Ali",
+        "url": ""
+      },
+      "minAppVersion": "26.36",
+      "iconUrl": "https://addons.appdevforall.org/p/flutter-starter-kit.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/flutter-starter-kit-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/flutter-starter-kit.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/templates/Flutter-Starter-Kit",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/flutter-starter-kit.cgt",
+        "sha256": "e369859f4305604ee33134491665ee29125a833a2bb5748075fc0e4446080f1b",
+        "size": 117662
+      }
+    },
+    {
+      "type": "template",
+      "slug": "fun-and-games-jme",
+      "addonId": "org.appdevforall.funandgamesjme",
+      "name": "Fun and Games JME",
+      "version": "1.0.0",
+      "summary": "Adds three playable jMonkeyEngine games to the New Project screen: a 3D demo, Block Game and Bubble Wand.",
+      "description": "Installs three small Android game projects built with jMonkeyEngine, so you can start from a complete, playable game instead of an empty activity. Demo is a 3D Earth you spin by touch with an orbiting rocket, written in Java. Block Game is a falling-block puzzle and Bubble Wand is a first-person bubble shooter, both written in Kotlin. Each project builds and runs on the device.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "games",
+        "jmonkeyengine",
+        "templates",
+        "kotlin",
+        "java"
+      ],
+      "author": {
+        "name": "James Turner",
+        "url": ""
+      },
+      "minAppVersion": "26.40",
+      "iconUrl": "https://addons.appdevforall.org/p/fun-and-games-jme.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/fun-and-games-jme-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/fun-and-games-jme.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/templates/Fun-and-Games-JME",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/fun-and-games-jme.cgt",
+        "sha256": "e3fa4eb873078e5599d1a216ca7ba377a66aaa40071bb3f7538f7d1fbf31fee8",
+        "size": 22070537
+      }
+    },
+    {
+      "type": "template",
+      "slug": "fun-and-games-libgdx",
+      "addonId": "org.appdevforall.funandgameslibgdx",
+      "name": "Fun and Games LibGDX",
+      "version": "1.0.0",
+      "summary": "Adds three playable libGDX games to the New Project screen: a 3D demo, Block Game and Bubble Wand.",
+      "description": "Installs three small Android game projects built with libGDX, so you can start from a complete, playable game instead of an empty activity. Demo is a 3D Earth you spin by touch with an orbiting rocket, written in Java. Block Game is a falling-block puzzle and Bubble Wand is a first-person bubble shooter, both written in Kotlin. Each project builds and runs on the device. These are libGDX ports of the Fun and Games JME templates.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "games",
+        "libgdx",
+        "templates",
+        "kotlin",
+        "java"
+      ],
+      "author": {
+        "name": "James Turner",
+        "url": ""
+      },
+      "minAppVersion": "26.40",
+      "iconUrl": "https://addons.appdevforall.org/p/fun-and-games-libgdx.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/fun-and-games-libgdx-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/fun-and-games-libgdx.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/templates/Fun-and-Games-LibGDX",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/fun-and-games-libgdx.cgt",
+        "sha256": "d614c2c6c2a7d3e389343c23d0e6097a6de71c78e55fc871671317ab4ccb03e3",
+        "size": 10161502
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "get-ai-models",
+      "addonId": "org.appdevforall.getaimodels",
+      "name": "Get AI Models",
+      "version": "1.1.0",
+      "summary": "Downloads small language models for on-device AI addons.",
+      "description": "Lists a curated set of small GGUF language models and downloads the one you choose. The AI addons then run that model on the device.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "models",
+        "download"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.29",
+      "iconUrl": "https://addons.appdevforall.org/p/get-ai-models.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/get-ai-models-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/get-ai-models.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Get-AI-Models",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/get-ai-models.cgp",
+        "sha256": "4e27a0ce6be08f216018fb235abc9541913deaacdedee3c591478e4d0a8ede41",
+        "size": 4854876
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/get-ai-models-src.tar.gz",
+        "sha256": "28203957091cabe33c93fc387f32d8478d467f97fa834131872e481a2d77c0e7",
+        "size": 576639
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "icons-repository",
+      "addonId": "dev.omar.plugin.iconsrepo",
+      "name": "Icons Repository",
+      "version": "2.0.3",
+      "summary": "Adds vector icons to a project from inside the editor.",
+      "description": "Browses a library of vector drawable icons and writes the one you pick straight into the project resources. Contributed to Code on the Go by Omar Haidar.",
+      "origin": "community",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "icons",
+        "resources",
+        "design"
+      ],
+      "author": {
+        "name": "Omar Haidar",
+        "url": "https://github.com/omar-haidar"
+      },
+      "minAppVersion": "26.42",
+      "iconUrl": "https://addons.appdevforall.org/p/icons-repository.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/icons-repository-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/icons-repository.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Icons-Repository",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/icons-repository.cgp",
+        "sha256": "4fd00fc955c1c9f39894b5417d4351574cacab97207b0e85f088b387961ed4cb",
+        "size": 8368583
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/icons-repository-src.tar.gz",
+        "sha256": "58ed1b6e6bd673993f86873e48c14e088172b6991c46bbaaaa452820114865b7",
+        "size": 2786637
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "jvm-tools",
+      "addonId": "com.appdevforall.jvm.plugin",
+      "name": "JVM Tools",
+      "version": "1.0.0",
+      "summary": "Runs Java and Kotlin programs, with a main-class picker and program arguments.",
+      "description": "Compiles a folder of Java and Kotlin files on the device and runs the main class you choose, with the arguments you give it. Output appears in Build Output. Adds a Java/Kotlin Program template.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "java",
+        "kotlin",
+        "templates"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.37",
+      "iconUrl": "https://addons.appdevforall.org/p/jvm-tools.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/jvm-tools-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/jvm-tools.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/JVM-Tools",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/jvm-tools.cgp",
+        "sha256": "6170cdcb010c09458068476859ad815d225ed0eb7a5d6e35d59a75f05861179a",
+        "size": 1090157
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/jvm-tools-src.tar.gz",
+        "sha256": "693d25a7fcbd3124dab78f8c4c78e2802a3be4cafbb460fe56bceab4c5221c9c",
+        "size": 551673
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "jetpack-compose-preview",
+      "addonId": "org.appdevforall.composepreview",
+      "name": "Jetpack Compose Preview",
+      "version": "1.0.0",
+      "summary": "Renders Compose preview functions on the device.",
+      "description": "Draws a Jetpack Compose @Preview function without building and running the whole app, so you see a layout change quickly.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "compose",
+        "preview",
+        "ui"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/jetpack-compose-preview.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/jetpack-compose-preview-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/jetpack-compose-preview.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Jetpack-Compose-Preview",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/jetpack-compose-preview.cgp",
+        "sha256": "5394efc096f4e111cfbf5016b7f85ac26b636855adc7841d383f6c83df0b4d44",
+        "size": 30201839
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/jetpack-compose-preview-src.tar.gz",
+        "sha256": "82eba9a187198c72fbe95f476f78709386fc8b09f9962b8db919fe79ab10e3f3",
+        "size": 21648479
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "keystore-generator",
+      "addonId": "com.appdevforall.keygen.plugin",
+      "name": "Keystore Generator",
+      "version": "1.0.0",
+      "summary": "Creates and manages app signing keystores on the device.",
+      "description": "Generates an Android release keystore and stores it safely, so you can sign a release build without a desktop machine.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "signing",
+        "release",
+        "security"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/keystore-generator.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/keystore-generator-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/keystore-generator.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Keystore-Generator",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/keystore-generator.cgp",
+        "sha256": "f71866c269561efafd322bda1c46beaddec81cd02bfe9d4590fd29bab158e2ec",
+        "size": 7945109
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/keystore-generator-src.tar.gz",
+        "sha256": "a559f3e71c625b488f8629017e98acec32032566800da8d88fa790843ab03a6b",
+        "size": 529153
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "layout-editor",
+      "addonId": "org.appdevforall.codeonthego.layouteditor",
+      "name": "Layout Editor",
+      "version": "1.0.0",
+      "summary": "Edits Android XML layouts by dragging views.",
+      "description": "A visual editor for Android XML layouts. Drag a view onto the canvas and the editor writes the XML for you.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "layout",
+        "ui",
+        "xml"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/layout-editor.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/layout-editor-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/layout-editor.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Layout-Editor",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/layout-editor.cgp",
+        "sha256": "dae21b0b9f045e01a79419b89bf2a9eab3c0ed57ce8488efc1892868821295bd",
+        "size": 9141762
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/layout-editor-src.tar.gz",
+        "sha256": "f2aa8cc21ee6a0f6d918064261ce8512d72c9862a9990da85295cf49e8608da9",
+        "size": 1801044
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "markdown-previewer",
+      "addonId": "org.appdevforall.markdownpreviewer",
+      "name": "Markdown Previewer",
+      "version": "1.0.1",
+      "summary": "Shows a live preview of Markdown and HTML files.",
+      "description": "Renders the Markdown or HTML file you are editing beside the source, and updates the preview as you type.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "markdown",
+        "preview",
+        "docs"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/markdown-previewer.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/markdown-previewer-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/markdown-previewer.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Markdown-Previewer",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/markdown-previewer.cgp",
+        "sha256": "1cdc0726520e988f0d00a2e99c17fe3179882e1229161dee0624730f31592ff0",
+        "size": 4575885
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/markdown-previewer-src.tar.gz",
+        "sha256": "e4e21924ab859a09b738f26c08ec18ab5e23231172a3f2a726d11830f7370c23",
+        "size": 523353
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "ndk-installer",
+      "addonId": "org.appdevforall.ndkinstaller",
+      "name": "NDK Installer",
+      "version": "1.1.1",
+      "summary": "Installs the NDK and CMake, and adds a native project template.",
+      "description": "Downloads and installs the Android NDK and CMake on the device, then adds a native activity template so you can start a C++ project.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ndk",
+        "cpp",
+        "native"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/ndk-installer.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/ndk-installer-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/ndk-installer.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/NDK-Installer",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/ndk-installer.cgp",
+        "sha256": "03686085718283c23a01d7bb85e35b8c4a38f729f9b24d0f7905dcf4a0ab0d51",
+        "size": 202752590
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/ndk-installer-src.tar.gz",
+        "sha256": "e5df504f84c3f35a7145e50127ab669dcb8c2e9c1d15fef0ea2639c74ee6b9ae",
+        "size": 648782
+      }
+    },
+    {
+      "type": "template",
+      "slug": "native-logging-demos",
+      "addonId": "org.appdevforall.nativeloggingdemos",
+      "name": "Native Logging Demos",
+      "version": "1.0.0",
+      "summary": "Adds two projects that show how to write to the App Logs window from C and from C++.",
+      "description": "Installs two small native Android projects on the New Project screen. Each has one button that writes a series of lines to the Android log from native code, which Code on the Go shows in its App Logs window: one line at each priority, formatted values, a failed system call, and a line from a second thread. The C project uses C11 and the liblog calls directly; the C++ project uses C++17 with a type-safe stream logger and an RAII timer. Both need the NDK-Installer plugin, which provides the NDK and CMake.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ndk",
+        "c",
+        "cpp",
+        "logging",
+        "templates"
+      ],
+      "author": {
+        "name": "James Turner",
+        "url": ""
+      },
+      "minAppVersion": "26.40",
+      "iconUrl": "https://addons.appdevforall.org/p/native-logging-demos.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/native-logging-demos-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/native-logging-demos.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/templates/Native-Logging-Demos",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/native-logging-demos.cgt",
+        "sha256": "d56c2d316c0729b1d56a67ff85e86129332608d17a54af5ecb83eb805333b2e9",
+        "size": 352927
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "project-to-template",
+      "addonId": "org.appdevforall.projecttotemplate",
+      "name": "Project to Template",
+      "version": "1.0.0",
+      "summary": "Turns the open project into a reusable template.",
+      "description": "Takes the project you have open and writes it out as a Code on the Go template, so you can start new projects from it.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "templates",
+        "project",
+        "reuse"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/project-to-template.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/project-to-template-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/project-to-template.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Project-to-Template",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/project-to-template.cgp",
+        "sha256": "c1a84b923bff5de6d654b1fe9db73152a743a4ceba334149f4a9d152a351b9ae",
+        "size": 4642425
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/project-to-template-src.tar.gz",
+        "sha256": "466c6f499cba5370904a3f6b6c759228145f5828c59cbf4bf6db1a272ecfbd27",
+        "size": 538774
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "python-tools",
+      "addonId": "com.appdevforall.python.plugin",
+      "name": "Python Tools",
+      "version": "1.2.0",
+      "summary": "Adds Python and Flask project templates, and runs them.",
+      "description": "Installs Python and Flask starter projects and gives them a run experience inside the editor.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "python",
+        "flask",
+        "templates"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.41",
+      "iconUrl": "https://addons.appdevforall.org/p/python-tools.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/python-tools-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/python-tools.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Python-Tools",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/python-tools.cgp",
+        "sha256": "c5254a90892517e5f09cbab48afda2b7223285389757d25aaea887239c9ed27b",
+        "size": 16113089
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/python-tools-src.tar.gz",
+        "sha256": "786ef513b5d0f20bb40e66436b92d703b4dcd2633732aaa531e0f4336dcf5da5",
+        "size": 620956
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "rainbow-brackets",
+      "addonId": "org.appdevforall.rainbowbrackets",
+      "name": "Rainbow Brackets",
+      "version": "1.0.0",
+      "summary": "Colors brackets by depth so pairs are easy to see.",
+      "description": "Gives each level of parentheses, brackets, and braces its own colour, so you can see which opening bracket matches which closing one.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "editor",
+        "readability",
+        "brackets"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.27",
+      "iconUrl": "https://addons.appdevforall.org/p/rainbow-brackets.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/rainbow-brackets-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/rainbow-brackets.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Rainbow-Brackets",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/rainbow-brackets.cgp",
+        "sha256": "c4d65610adcfb79bf731f4cab7428efdcafffc5eeb205ef9d09eee74a53730a4",
+        "size": 663236
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/rainbow-brackets-src.tar.gz",
+        "sha256": "059b868c48db272aefc0907ceae263e09af24be8d719fe144c21e0e10c4e7c11",
+        "size": 513666
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "random-xkcd",
+      "addonId": "org.appdevforall.randomxkcd",
+      "name": "Random XKCD",
+      "version": "1.0.0",
+      "summary": "Shows xkcd comics in the editor's bottom sheet.",
+      "description": "Fetches a comic from xkcd and shows it in the bottom sheet. A small break without leaving the editor.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "fun",
+        "comics"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/random-xkcd.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/random-xkcd-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/random-xkcd.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Random-XKCD",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/random-xkcd.cgp",
+        "sha256": "6f66936d15d307df554232667c17c19d8dcbbb292c9668ee432263d097a89ad6",
+        "size": 5042905
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/random-xkcd-src.tar.gz",
+        "sha256": "eace295bc7e7f51730ed732c45c2f9cf21b7df6a495b0f75891006e4d308076c",
+        "size": 534975
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "share-your-apps",
+      "addonId": "org.appdevforall.shareyourapps",
+      "name": "Share Your Apps",
+      "version": "1.0.3",
+      "summary": "Publish your apps and their source to a store on your local network.",
+      "description": "Turns the apps you build into a small web store that people on the same Wi-Fi network or hotspot open in their phone's browser, with no internet and no accounts. The companion Share Your Apps Server serves the store, and a store can be copied to another phone by QR code, typed code or sound.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "publishing",
+        "store",
+        "network",
+        "offline"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/share-your-apps.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/share-your-apps-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/share-your-apps.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Share-Your-Apps",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/share-your-apps.cgp",
+        "sha256": "d09b32abe8ddea467a5b44017cbdfecd5af9c7cff99c0be7b852f37193945a60",
+        "size": 560944
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/share-your-apps-src.tar.gz",
+        "sha256": "2ca3c25a33bcf5e30efe3ff9886116d1539147825f11619a2aca2205de7221fa",
+        "size": 8043147
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "shell-hooks",
+      "addonId": "org.appdevforall.shellhooks",
+      "name": "Shell Hooks",
+      "version": "1.0.1",
+      "summary": "Runs your shell scripts when the IDE opens a project, saves a file, or finishes a build.",
+      "description": "Hooks Code on the Go into the workflows you already script. Put an executable script in a hooks folder and it runs when a project opens or closes, a file is opened, saved or closed, or a build starts, succeeds or fails, with the file or project passed in $1. Scripts kept in a project run only after you review and trust them. Off until you turn it on.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "shell",
+        "automation",
+        "scripts",
+        "hooks"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.48",
+      "iconUrl": "https://addons.appdevforall.org/p/shell-hooks.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/shell-hooks-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/shell-hooks.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Shell-Hooks",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/shell-hooks.cgp",
+        "sha256": "c16c4025cd02a6ceab61825c1da13f117eb51a3305dc4e96c4db1a89d0a01388",
+        "size": 4719311
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/shell-hooks-src.tar.gz",
+        "sha256": "3254330c688ceecf233ab2b2f37a9a791fc4c005cac3ab0fbf97d25f5c552b28",
+        "size": 594447
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "sketch-to-ui",
+      "addonId": "com.appdevforall.sketchtoui.plugin",
+      "name": "Sketch to UI",
+      "version": "1.1.0",
+      "summary": "Turns a drawing or screenshot into an Android layout.",
+      "description": "Takes a photograph of a hand-drawn sketch, or a screenshot of an interface, and produces Android XML layout code from it.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "ai",
+        "layout",
+        "ui"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/sketch-to-ui.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/sketch-to-ui-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/sketch-to-ui.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Sketch-to-UI",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/sketch-to-ui.cgp",
+        "sha256": "e584b2ead369535096effc05dcecf637ef6af344305e42f1bb64598762ebf510",
+        "size": 91965213
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/sketch-to-ui-src.tar.gz",
+        "sha256": "f7d813f6641d206339c7c17a2a12d3694ea465ba5e93f3c5f6a324810d9a896a",
+        "size": 11176111
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "speech-to-text",
+      "addonId": "com.itsaky.androidide.plugins.stt",
+      "name": "Speech to Text",
+      "version": "1.1.0",
+      "summary": "Dictates code and text into the editor with your voice.",
+      "description": "Adds a microphone button to the editor toolbar. Speak, and the words are written at the cursor. With the AI Core addon installed, speech becomes code.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "voice",
+        "accessibility",
+        "editor"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.29",
+      "iconUrl": "https://addons.appdevforall.org/p/speech-to-text.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/speech-to-text-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/speech-to-text.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Speech-to-Text",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/speech-to-text.cgp",
+        "sha256": "a651d09d27d982fd073819bfdab6b13a0a8b827b02d646930c60cfe142752138",
+        "size": 9974753
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/speech-to-text-src.tar.gz",
+        "sha256": "b391f40b7b7dc1d66971d9eb0e317cfaba7a8e557ee118dae5cb56c064e6d2c9",
+        "size": 549733
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "vector-search",
+      "addonId": "com.itsaky.androidide.plugins.vectorsearch",
+      "name": "Vector Search",
+      "version": "1.1.0",
+      "summary": "Searches the project by meaning, not only by exact text.",
+      "description": "Ranks search results by how close their meaning is to the words you typed, so you find related code that a plain text search would miss. Needs AI Core and an agent plugin whose backend produces embeddings.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "search",
+        "ai",
+        "navigation"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "26.41",
+      "iconUrl": "https://addons.appdevforall.org/p/vector-search.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/vector-search-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/vector-search.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Vector-Search",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/vector-search.cgp",
+        "sha256": "8c22d24d89809347e9e0de27e179617b52c54bbe95ceeef370ad0ea0cc063702",
+        "size": 10062204
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/vector-search-src.tar.gz",
+        "sha256": "9935b4a0e875bb0f440860f06b029edbe0677bcf0bfccafc1fc720778836956f",
+        "size": 592133
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "voice-alerts",
+      "addonId": "org.appdevforall.voicealerts",
+      "name": "Voice Alerts",
+      "version": "1.0.0",
+      "summary": "Plays a sound when a build finishes or fails.",
+      "description": "Plays a short sound for each build result, so you know whether the build passed without watching the screen.",
+      "origin": "appdevforall",
+      "license": "AGPL-3.0-or-later",
+      "tags": [
+        "build",
+        "audio",
+        "notification"
+      ],
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "minAppVersion": "",
+      "iconUrl": "https://addons.appdevforall.org/p/voice-alerts.png",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/voice-alerts-night.png",
+      "pageUrl": "https://addons.appdevforall.org/p/voice-alerts.html",
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Voice-Alerts",
+      "download": {
+        "url": "https://addons.appdevforall.org/dl/voice-alerts.cgp",
+        "sha256": "d0c035084253f2e6e01600c19a8ff3527ba79b967a8895056635e042e6aa5691",
+        "size": 10131067
+      },
+      "sourceTarball": {
+        "url": "https://addons.appdevforall.org/src/voice-alerts-src.tar.gz",
+        "sha256": "97dc12d4d078a8dcbf9aae077ad63ae277eb3a9e6ddb5d47d5c8282f3e8f7381",
+        "size": 732044
+      }
+    }
+  ]
+}

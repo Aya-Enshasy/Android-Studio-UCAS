@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="24dp" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <EditText android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Student name" />
+    <Button android:id="@+id/add" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save student" />
+    <Button android:id="@+id/remove" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Delete selected" />
+    <ListView android:id="@+id/students" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="24dp" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Local training account • use a test password" />
+    <EditText android:id="@+id/query" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Username" />
+    <EditText android:id="@+id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Test password" android:inputType="textPassword" android:saveEnabled="false" />
+    <LinearLayout android:id="@+id/credentials" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="visible">
+        <Button android:id="@+id/register" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Register" />
+        <Button android:id="@+id/login" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Sign in" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/filters" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone">
+        <Button android:id="@+id/search" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Search" />
+        <Button android:id="@+id/cart" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Cart" />
+        <Button android:id="@+id/favorites" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Favorites" />
+    </LinearLayout>
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+BasicActivity/template/template.json
+BottomNavActivity/template/template.json
+CodeOnTheGoPlugin/template/template.json
+ComposeActivity/template/template.json
+EmptyActivity/template/template.json
+JavaScriptInSQLite/template/template.json
+NavigationDrawer/template/template.json
+NoActivity/template/template.json
+NoAndroidX/template/template.json
+TabbedActivity/template/template.json

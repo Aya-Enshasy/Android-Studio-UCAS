@@ -1,0 +1,22 @@
+UCAS Pocket Studio bundled add-ons
+
+App Dev For All is the original author and publisher of these add-ons.
+Their original packages and corresponding source archives accompany this distribution.
+
+Layout Editor 1.0.0
+Jetpack Compose Preview 1.0.0
+JVM Tools 1.0.0
+APK Analyzer 1.0.0
+
+Each package is declared AGPL-3.0-or-later by its publisher.
+AGPL-3.0.txt contains the GNU Affero General Public License, version 3.
+The pinned publisher catalog and corresponding source archives are in ucas-third-party
+in the accompanying source distribution. addon-provenance.json records package hashes.
+
+Original project and publisher
+https://github.com/appdevforall/addons
+https://addons.appdevforall.org/
+
+Code on the Go is by App Dev For All and its contributors.
+The application's original GNU GPL version 3-or-later licensing and copyright notices apply.
+https://github.com/appdevforall/CodeOnTheGo

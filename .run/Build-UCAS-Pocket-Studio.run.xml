@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+	<configuration default="false" name="Build UCAS Pocket Studio APK" type="GradleRunConfiguration" factoryName="Gradle">
+		<ExternalSystemSettings>
+			<option name="externalProjectPath" value="$PROJECT_DIR$" />
+			<option name="externalSystemIdString" value="GRADLE" />
+			<option name="scriptParameters" value="--max-workers=2 --no-parallel --console=plain -Dorg.gradle.jvmargs=-Xmx4096m -Pkotlin.compiler.execution.strategy=in-process" />
+			<option name="taskNames">
+				<list>
+					<option value=":app:assembleV8Debug" />
+				</list>
+			</option>
+		</ExternalSystemSettings>
+		<method v="2" />
+	</configuration>
+</component>

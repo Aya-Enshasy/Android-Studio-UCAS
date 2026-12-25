@@ -1,0 +1,964 @@
+أريد منك العمل على تطوير المشروع الحالي بشكل احترافي وشامل،
+والتعامل معه باعتبارك فريقًا متخصصًا في:
+
+- Senior Android Engineering
+- Android IDE Development
+- Kotlin & Java Compilers
+- Gradle Build Systems
+- Mobile UI/UX Engineering
+- Software Architecture
+- Performance Optimization
+- Quality Assurance & Software Testing
+
+اسم المشروع الجديد المعتمد:
+
+Android Studio UCAS
+
+المشروع جزء من مبادرة تعليمية جامعية تهدف إلى تمكين طلبة
+تخصصات البرمجة وتطوير تطبيقات الهواتف الذكية من تنفيذ
+مشاريعهم الجامعية باستخدام الهواتف والأجهزة اللوحية، خاصة
+الطلبة الذين لا يمتلكون أجهزة لابتوب.
+
+المشروع الحالي مبني على Code on the Go، وقد أجريت عليه
+تعديلات وإضافات سابقة، وهو يعمل بصورة جيدة، لذلك يجب
+الحفاظ على جميع الوظائف الحالية وتطويرها.
+
+أريد تنفيذ التعديلات فعليًا داخل المشروع، وليس تقديم
+اقتراحات أو خطة نظرية فقط.
+
+══════════════════════════════════════
+1. الفحص الشامل للمشروع الحالي
+══════════════════════════════════════
+
+افحص مجلد المشروع كاملًا بجميع الملفات والمجلدات الفرعية
+والملفات المخفية والإضافات والمكتبات وملفات البناء.
+
+- افهم البنية المعمارية للمشروع بالكامل.
+- حدد جميع التعديلات السابقة وحافظ عليها.
+- افحص جميع المكتبات والإضافات المثبتة.
+- افحص جميع وظائف التطبيق الحالية.
+- افحص محرك تحرير الأكواد.
+- افحص نظام البناء والتشغيل.
+- افحص نظام المعاينة Preview.
+- افحص ملفات SDK وJDK وGradle وMaven.
+- افحص آلية تثبيت الأدوات والإضافات.
+- اكتشف الأخطاء والمشكلات الحالية.
+- افحص الملفات الكبيرة والمكررة.
+- حدد المكونات الضرورية وغير الضرورية.
+
+أنشئ نقطة استعادة آمنة قبل التعديل، وحافظ على جميع
+التعديلات غير المحفوظة في Git.
+
+لا تحذف أي ملفات أصلية أو أدوات ضرورية قبل التأكد من
+إمكانية استعادتها واختبار البديل.
+
+══════════════════════════════════════
+2. الهدف الأساسي للمشروع
+══════════════════════════════════════
+
+أريد تحويل التطبيق إلى بيئة تطوير متكاملة لتطبيقات Android
+على الهاتف والتابلت، قريبة قدر الإمكان من Android Studio
+على الكمبيوتر، من حيث:
+
+- المظهر.
+- الألوان.
+- ترتيب الأدوات.
+- أسماء الخيارات.
+- الأيقونات.
+- تجربة الاستخدام.
+- إنشاء المشاريع.
+- كتابة الأكواد.
+- التصميم والمعاينة.
+- إدارة المكتبات.
+- اكتشاف الأخطاء.
+- البناء والتشغيل.
+- إدارة الملفات.
+- تصدير المشاريع.
+
+الهدف أن يتمكن الطالب الذي تعلم باستخدام هذا التطبيق
+من الانتقال إلى Android Studio على الكمبيوتر بسهولة
+وبأقل قدر ممكن من إعادة التعلم.
+
+راجع أحدث إصدار مستقر من Android Studio من المصادر
+الرسمية، وادرس واجهاته ووظائفه ومسارات الاستخدام فيه
+قبل البدء بإعادة التصميم.
+
+أنشئ مصفوفة مقارنة تشمل كل وظيفة، وحدد حالتها:
+
+- Fully Supported
+- Partially Supported
+- Missing
+- Implemented and Tested
+- Requires External Service
+- Technically Limited
+
+اعمل على سد الفجوات القابلة للتنفيذ فعليًا.
+
+══════════════════════════════════════
+3. الهوية البصرية واسم التطبيق
+══════════════════════════════════════
+
+غيّر اسم العرض إلى:
+
+Android Studio UCAS
+
+سأرفق شعارًا خاصًا بالمشروع.
+
+استخدم الشعار المرفق بجودته الأصلية في:
+
+- Launcher Icon
+- Adaptive Icon
+- Splash Screen
+- Welcome Screen
+- About Screen
+- شاشة تجهيز بيئة التطوير
+
+حافظ على أبعاد الشعار وشفافيته وجودته.
+
+أريد واجهة باللغة الإنجليزية بالكامل واتجاه LTR،
+بمصطلحات Android Studio الأصلية.
+
+حافظ على دعم كتابة النصوص العربية داخل الأكواد
+وواجهات التطبيقات التي ينشئها الطالب.
+
+لا تغيّر Application ID أو المسارات الداخلية المرتبطة
+بأدوات التطوير قبل تحليل تبعياتها واختبار التوافق.
+
+حافظ على تراخيص المشروع الأصلي وإشعارات حقوق الملكية،
+ووضّح في About أنها نسخة تعليمية مستقلة تابعة للمشروع
+وليست تطبيقًا رسميًا صادرًا عن Google.
+
+══════════════════════════════════════
+4. إعادة تصميم UI/UX بالكامل
+══════════════════════════════════════
+
+أريد إعادة تصميم الواجهة لتكون قريبة جدًا من Android
+Studio New UI، مع تكييفها باحترافية لشاشات الهواتف.
+
+ادرس التصميم الحقيقي للبرنامج وطبّق أسلوبه في:
+
+- Dark Theme
+- Light Theme
+- Darcula-inspired editor colors
+- Syntax Highlighting
+- Typography
+- Tool Windows
+- Project Explorer
+- Toolbar
+- Editor Tabs
+- Context Menus
+- Status Bar
+- Bottom Panels
+- Dialogs
+- Settings
+- Code Suggestions
+- Error Indicators
+
+استخدم ألوانًا قريبة جدًا من Android Studio، مع درجات
+الرمادي الداكن والأزرق والأخضر الخاصة بأدوات التشغيل.
+
+استخدم أيقونات متجهة واضحة ومسموح باستخدامها.
+
+أريد تصميمًا احترافيًا يبدو كبيئة تطوير حقيقية.
+
+تجنب:
+- البطاقات الكبيرة غير الضرورية.
+- الألوان العشوائية.
+- التدرجات المبالغ فيها.
+- المساحات الفارغة المهدرة.
+- كثرة الشاشات والخطوات.
+- الأزرار الوهمية.
+- إخفاء الوظائف الأساسية داخل قوائم معقدة.
+
+اجعل مساحة كتابة الكود هي المساحة الأكبر.
+
+══════════════════════════════════════
+5. التصميم المتجاوب للأجهزة
+══════════════════════════════════════
+
+صمم واجهات متجاوبة وفق نوع الجهاز ومساحة الشاشة.
+
+Mobile Portrait:
+- محرر أكواد واسع.
+- قائمة ملفات جانبية قابلة للإخفاء.
+- شريط أدوات علوي منظم.
+- أدوات سفلية قابلة للتوسيع.
+- شريط رموز برمجية أعلى لوحة المفاتيح.
+- إمكانية ملء الشاشة.
+
+Mobile Landscape:
+- إمكانية عرض الملفات والكود معًا.
+- دعم تقسيم الشاشة.
+- إمكانية عرض المعاينة بجانب الكود.
+
+Tablet:
+- تجربة قريبة جدًا من Android Studio Desktop.
+- Project Explorer على اليسار.
+- Code Editor في المنتصف.
+- Preview أو Attributes على اليمين.
+- Build وLogcat وTerminal في الأسفل.
+- إمكانية تغيير أحجام اللوحات وإخفائها.
+
+ادعم استخدام:
+- Bluetooth Keyboard
+- External Mouse
+- Keyboard Shortcuts
+- Touch Gestures
+- Multi-window
+
+تأكد من عدم تغطية لوحة المفاتيح للأكواد أو الأزرار.
+
+══════════════════════════════════════
+6. شاشة البداية وتجهيز بيئة التطوير
+══════════════════════════════════════
+
+شاشة التجهيز الحالية تحتاج إلى إعادة تصميم كاملة.
+
+أريد Splash Screen أنيقة بالشعار المرفق، ثم شاشة
+احترافية لتجهيز بيئة التطوير بتصميم قريب من
+Android Studio Setup Wizard.
+
+اعرض:
+
+Setting up your development environment
+
+مع Progress Bar حقيقي يعكس تقدم العمليات الفعلية.
+
+اعرض مراحل التجهيز مثل:
+
+- Checking device compatibility
+- Checking available storage
+- Preparing development environment
+- Installing Java Development Kit
+- Preparing Android SDK
+- Configuring Gradle
+- Preparing Kotlin Compiler
+- Installing required libraries
+- Configuring build tools
+- Preparing offline dependencies
+- Installing bundled extensions
+- Verifying installation
+- Finalizing setup
+
+اعرض للمستخدم:
+- النسبة المئوية الحقيقية عند إمكانية حسابها.
+- المرحلة الحالية.
+- حجم التحميل.
+- الحجم المتبقي.
+- حالة الاتصال.
+- الوقت المتوقع عندما تكون البيانات كافية.
+- الخطوات المكتملة بعلامة نجاح.
+- تفاصيل اختيارية للسجلات.
+
+أضف:
+- Retry
+- Resume
+- Pause عند إمكانية دعمها
+- View Details
+- Repair Environment
+
+يجب ألا يبدأ التحميل من الصفر عند انقطاع الإنترنت
+إذا كان الاستئناف مدعومًا.
+
+لا تعِد تثبيت الأدوات السليمة عند كل تشغيل.
+
+عند فتح التطبيق مرة أخرى، افحص الأدوات بسرعة وانتقل
+مباشرة إلى الواجهة الرئيسية إذا كانت البيئة جاهزة.
+
+لا تستخدم نسبًا عشوائية أو تقدمًا وهميًا.
+
+══════════════════════════════════════
+7. شاشة Welcome to Android Studio UCAS
+══════════════════════════════════════
+
+صمم شاشة البداية بصورة قريبة من شاشة Android Studio.
+
+تتضمن:
+
+- New Project
+- Open
+- Recent Projects
+- Get from Version Control
+- Import Project
+- Open ZIP Project
+- Settings
+- SDK Manager
+- Plugins
+- Manage Environment
+
+اعرض المشاريع الأخيرة مع اسم المشروع ومساره وآخر تعديل.
+
+ادعم تثبيت المشاريع المفضلة وحذفها من قائمة المشاريع
+الأخيرة دون حذف ملفاتها.
+
+══════════════════════════════════════
+8. إنشاء المشاريع New Project
+══════════════════════════════════════
+
+أريد تجربة إنشاء المشاريع مشابهة لـ Android Studio.
+
+ادعم القوالب التالية كلما أمكن:
+
+- Empty Activity — Jetpack Compose
+- Empty Views Activity — XML
+- Basic Views Activity
+- Bottom Navigation Activity
+- Navigation Drawer Activity
+- Login Activity
+- No Activity
+- Java Project
+- Kotlin Project
+- Multi-module Project
+
+عند إنشاء المشروع اعرض:
+
+- Project Name
+- Package Name
+- Save Location
+- Language: Java / Kotlin
+- Minimum SDK
+- Build Configuration Language
+- Kotlin DSL
+- Groovy
+- Jetpack Compose
+- Material Design
+- AndroidX
+
+يجب إنشاء مشروع Android حقيقي بهيكل قياسي ومتوافق
+مع Android Studio Desktop.
+
+اختبر كل قالب بالبناء والتشغيل.
+
+══════════════════════════════════════
+9. محرر الأكواد Code Editor
+══════════════════════════════════════
+
+طوّر محرر الأكواد ليقترب من تجربة Android Studio.
+
+تحقق من دعم وتنفيذ:
+
+- Java Syntax Highlighting
+- Kotlin Syntax Highlighting
+- XML Syntax Highlighting
+- Gradle Syntax Highlighting
+- Code Completion
+- Intelligent Suggestions
+- Auto Import
+- Optimize Imports
+- Error Detection
+- Warning Detection
+- Quick Fixes
+- Code Formatting
+- Auto Indentation
+- Matching Brackets
+- Auto Closing Brackets
+- Code Folding
+- Line Numbers
+- Multiple Tabs
+- Undo / Redo
+- Find and Replace
+- Find in Files
+- Go to Definition
+- Find Usages
+- Rename Refactoring
+- Extract Method
+- Parameter Information
+- Documentation Popup
+- Multi-line Selection
+- Duplicate Line
+- Comment / Uncomment
+- Code Snippets
+- Live Templates
+- Autosave
+
+ادعم اكتشاف الأخطاء أثناء الكتابة قدر الإمكان، مع
+توضيح الخطأ والانتقال مباشرة إلى السطر المرتبط به.
+
+أضف شريطًا مخصصًا للرموز البرمجية المهمة على الهاتف.
+
+══════════════════════════════════════
+10. Project Explorer وإدارة الملفات
+══════════════════════════════════════
+
+أريد شجرة ملفات مشابهة لـ Android Studio.
+
+وفّر طرق عرض:
+
+- Android
+- Project
+- Packages
+
+وتعامل مع:
+
+- manifests
+- java
+- kotlin
+- res
+- layout
+- drawable
+- mipmap
+- values
+- menu
+- navigation
+- xml
+- assets
+- Gradle Scripts
+
+أضف قائمة سياقية عند الضغط المطول:
+
+- New
+- Copy
+- Cut
+- Paste
+- Rename
+- Delete
+- Refactor
+- Move
+- Duplicate
+- Open With
+- Show in Project
+
+ضمن New أضف:
+
+- Activity
+- Fragment
+- Java Class
+- Kotlin Class / File
+- Interface
+- Enum
+- Package
+- Android Resource File
+- Layout Resource File
+- Drawable Resource File
+- Menu Resource File
+- Navigation Resource File
+- Vector Asset
+- Image Asset
+- Directory
+- Module
+
+══════════════════════════════════════
+11. XML Layout Editor — أولوية قصوى
+══════════════════════════════════════
+
+هذا القسم مهم جدًا للتدريس الجامعي.
+
+أريد تجربة قريبة جدًا من Layout Editor في Android Studio.
+
+ادعم:
+
+- Code
+- Split
+- Design
+- Live Preview
+- Drag and Drop
+- Component Tree
+- Palette
+- Attributes Panel
+- Constraint Editing
+- Blueprint Preview
+- Device Preview
+- Screen Orientation
+- Light / Dark Preview
+- Zoom In / Zoom Out
+- Refresh Preview
+
+أضف Palette تحتوي على العناصر الشائعة:
+
+- TextView
+- EditText
+- Button
+- ImageView
+- ImageButton
+- CheckBox
+- RadioButton
+- Switch
+- Spinner
+- RecyclerView
+- CardView
+- MaterialButton
+- TextInputLayout
+- FloatingActionButton
+- LinearLayout
+- RelativeLayout
+- ConstraintLayout
+- FrameLayout
+- ScrollView
+- Toolbar
+- BottomNavigationView
+
+عند تحديد عنصر، يجب أن أتمكن من تعديل خصائصه:
+
+- ID
+- Text
+- Text Size
+- Text Color
+- Font
+- Width
+- Height
+- Margin
+- Padding
+- Background
+- Visibility
+- Constraints
+- Gravity
+- Orientation
+- Image Source
+
+يجب أن تنعكس التعديلات البصرية على XML الحقيقي،
+وأن تنعكس تعديلات XML على المعاينة.
+
+افحص نظام المعاينة الذي أضفته سابقًا وحافظ على وظائفه
+وطوّره دون فقدان أي ميزة.
+
+لا تستخدم معاينة وهمية أو صورة ثابتة.
+
+══════════════════════════════════════
+12. Jetpack Compose
+══════════════════════════════════════
+
+تحقق من الدعم الحقيقي الكامل للمشاريع المبنية باستخدام:
+
+- Jetpack Compose
+- Material 3
+- Composable Functions
+- State Management
+- Navigation Compose
+- LazyColumn
+- LazyRow
+- ViewModel
+- Compose Animations
+- Compose Themes
+- Compose Preview
+- @Preview
+- Interactive Preview عند إمكانية التنفيذ
+
+أريد كتابة الكود وبناء المشروع وتشغيله ومعاينته.
+
+افصل بوضوح بين المعاينة الفعلية وتشغيل المشروع الكامل.
+
+══════════════════════════════════════
+13. المكتبات والمهارات الجامعية
+══════════════════════════════════════
+
+افحص إمكانية تنفيذ المهارات المطلوبة في مساقات
+تطوير تطبيقات Android من المستوى الأول حتى المتقدم.
+
+تحقق من المكتبات والتقنيات التالية بمشاريع حقيقية:
+
+Core Android:
+- Java
+- Kotlin
+- XML
+- Activities
+- Fragments
+- Intents
+- Bundles
+- Permissions
+- Services
+- Broadcast Receivers
+- Notifications
+- WorkManager
+
+Architecture:
+- MVVM
+- Clean Architecture
+- Repository Pattern
+- ViewModel
+- LiveData
+- StateFlow
+- Kotlin Coroutines
+- Hilt
+- Dependency Injection
+
+Local Storage:
+- SharedPreferences
+- DataStore
+- SQLite
+- Room Database
+- SQLite Database Inspector
+- CRUD Operations
+
+Networking:
+- Retrofit
+- OkHttp
+- REST APIs
+- JSON
+- Gson
+- Kotlin Serialization
+- Volley
+- Glide
+- Coil
+- Picasso
+
+Firebase:
+- Firebase Authentication
+- Cloud Firestore
+- Realtime Database
+- Firebase Storage
+- Firebase Cloud Messaging
+- Google Services Plugin
+
+Advanced:
+- CameraX
+- Google Maps
+- Location Services
+- Sensors
+- Bluetooth
+- File Management
+- Material Design
+- Navigation Component
+- Paging
+- Data Binding
+- View Binding
+- KSP
+- KAPT
+- WebView
+
+لا تعتبر مجرد إمكانية إضافة اسم المكتبة إلى Gradle
+دليلًا على دعمها.
+
+يجب التحقق من تحميلها وبناء المشروع واستخدامها فعليًا.
+
+ميّز بين الأدوات التي تعمل Offline والأدوات التي تحتاج
+إلى الإنترنت أو حسابات وخدمات خارجية.
+
+══════════════════════════════════════
+14. Gradle وSDK وإدارة المكتبات
+══════════════════════════════════════
+
+أريد توفير تجربة متقدمة تشمل:
+
+- Gradle Sync
+- Gradle Build
+- Clean Project
+- Rebuild Project
+- Build APK
+- Build App Bundle
+- Generate Signed APK
+- Generate Signed Bundle
+- SDK Manager
+- Dependency Manager
+- Gradle Version Management
+- Build Variants
+- Product Flavors
+- Version Catalogs
+- Maven Central
+- Google Maven
+- Local Maven Repository
+- Offline Gradle Mode
+
+تحقق من توافق:
+
+- JDK
+- Kotlin
+- Gradle
+- Android Gradle Plugin
+- Android SDK
+- Build Tools
+- AAPT2
+- D8
+- R8
+
+أنشئ آلية لإدارة الإصدارات المتوافقة ومنع التعارض بينها.
+
+لا تحدّث المكتبات عشوائيًا إلى أحدث إصدار إذا كان ذلك
+سيؤدي إلى تعطيل البناء على الهاتف.
+
+══════════════════════════════════════
+15. التشغيل والتصحيح Debugging
+══════════════════════════════════════
+
+طوّر خيارات التشغيل لتشمل قدر الإمكان:
+
+- Run
+- Debug
+- Stop
+- Rerun
+- Build Output
+- Logcat
+- Terminal
+- Problems Panel
+- Stack Trace
+- Breakpoints
+- Variable Inspection
+- Step Into
+- Step Over
+- Step Out
+- Evaluate Expression
+- Unit Testing
+- Instrumentation Testing
+- APK Analyzer
+- Database Inspector
+- Network Inspector
+- Memory and CPU Profiler
+
+اجعل زر التشغيل الأخضر واضحًا في مكان قريب من
+Android Studio.
+
+وفّر إمكانية بناء التطبيق وتثبيته وتشغيله على نفس الهاتف،
+وفق صلاحيات Android الرسمية.
+
+ادرس إمكانية دعم الأجهزة الخارجية والمحاكاة وفق الإمكانيات
+الفعلية للجهاز، ووثّق القيود التقنية بوضوح.
+
+══════════════════════════════════════
+16. Git وإدارة المشاريع
+══════════════════════════════════════
+
+ادعم:
+
+- Git Integration
+- GitHub
+- Clone Repository
+- Commit
+- Push
+- Pull
+- Branches
+- Merge
+- History
+- File Differences
+- Import ZIP
+- Export ZIP
+- Backup Project
+- Restore Project
+
+تأكد من حماية بيانات الدخول والمفاتيح وعدم تضمينها
+ضمن الملفات المصدّرة.
+
+══════════════════════════════════════
+17. التوافق مع Android Studio Desktop
+══════════════════════════════════════
+
+هذا شرط أساسي للغاية.
+
+أريد أن يستطيع الطالب:
+
+1. إنشاء مشروع على الهاتف.
+2. كتابة الأكواد وتصميم الواجهات.
+3. إضافة المكتبات.
+4. بناء المشروع وتشغيله.
+5. تصدير المشروع ZIP.
+6. فتحه على Android Studio في الكمبيوتر.
+7. متابعة العمل دون إعادة إنشاء المشروع.
+
+والعكس كذلك:
+
+إنشاء مشروع على Android Studio Desktop ثم استيراده
+إلى التطبيق والعمل عليه من الهاتف عندما تكون إصدارات
+الأدوات والتبعيات مدعومة.
+
+حافظ على البنية القياسية للمشاريع، ولا تربط المشروع
+بمسارات الهاتف أو إعداداته المحلية بطريقة تمنع نقله.
+
+══════════════════════════════════════
+18. تقليل الحجم وتحسين الأداء
+══════════════════════════════════════
+
+حجم مجلد المشروع الحالي يقارب 13GB.
+
+أريد تحليلًا دقيقًا لاستهلاك المساحة مع فصل:
+
+- Source Code Size
+- Build Files
+- Gradle Cache
+- SDK
+- JDK
+- NDK
+- Maven Repository
+- Bundled Dependencies
+- Temporary Files
+- APK Size
+- Installed Application Size
+- Total Size After Initial Setup
+
+حدد أكبر الملفات والمجلدات بالميجابايت والجيجابايت.
+
+ابحث عن:
+- الملفات المكررة.
+- الإصدارات غير المستخدمة.
+- ملفات البناء القابلة لإعادة التوليد.
+- الملفات المؤقتة.
+- الموارد غير المستخدمة.
+- المكتبات غير الضرورية.
+- الملفات التي يمكن ضغطها.
+
+حافظ على الأدوات الضرورية للتشغيل دون إنترنت،
+ولا تحذف Gradle Cache أو Maven Repository أو SDK
+بشكل عشوائي.
+
+ادرس توفير نظام تثبيت مرن:
+
+Essential Installation:
+الأدوات الأساسية لتطوير Android.
+
+Full Installation:
+الأدوات الأساسية والمتقدمة المطلوبة للمساقات الجامعية.
+
+Optional Components:
+الأدوات الإضافية التي يمكن تحميلها عند الحاجة.
+
+أريد أقل حجم ممكن دون التضحية بالوظائف الأساسية
+أو تعطيل التشغيل Offline.
+
+اعرض مقارنة دقيقة للحجم قبل التحسين وبعده.
+
+══════════════════════════════════════
+19. العمل دون إنترنت Offline First
+══════════════════════════════════════
+
+التطبيق مخصص لطلبة يعيشون في بيئات محدودة الموارد
+وفيها ضعف وانقطاع متكرر للإنترنت والكهرباء.
+
+لذلك أعطِ أولوية قصوى إلى:
+
+- العمل دون اتصال بعد التجهيز الأول.
+- تخزين التبعيات المطلوبة محليًا.
+- تجنب إعادة تحميل الملفات الموجودة.
+- استئناف التحميل بعد انقطاع الاتصال.
+- حفظ المشاريع تلقائيًا.
+- استعادة العمل بعد إغلاق التطبيق المفاجئ.
+- تقليل استهلاك الإنترنت.
+- عرض حجم التنزيل قبل البدء.
+- إمكانية تجهيز حزمة Offline قابلة للنقل بين الأجهزة
+  عندما تسمح التراخيص والتوافق التقني بذلك.
+
+══════════════════════════════════════
+20. الاختبارات العملية الإلزامية
+══════════════════════════════════════
+
+لا تكتفِ بمراجعة الأكواد.
+
+أنشئ مشاريع اختبار حقيقية تشمل:
+
+Project 1:
+Java + XML + Calculator.
+
+Project 2:
+Kotlin + XML + Activities + Intents.
+
+Project 3:
+Student Management System باستخدام SQLite.
+
+Project 4:
+Room Database + CRUD + MVVM.
+
+Project 5:
+REST API + Retrofit + RecyclerView.
+
+Project 6:
+Jetpack Compose + Material 3 + Navigation.
+
+Project 7:
+Firebase Authentication + Firestore، باستخدام
+بيئة اختبار مصرح بها عند توفرها.
+
+Project 8:
+E-Commerce Application يتضمن:
+- Login
+- Registration
+- Product List
+- Product Details
+- Search
+- Shopping Cart
+- Favorites
+- Local Database
+- API Integration
+- MVVM
+- Image Loading
+- Navigation
+
+اختبر أيضًا:
+
+- إنشاء المشاريع.
+- تعديل الملفات.
+- إضافة الصور والأيقونات.
+- تعديل XML.
+- المعاينة.
+- إضافة المكتبات.
+- البناء.
+- التشغيل.
+- اكتشاف الأخطاء.
+- التصدير والاستيراد.
+- التشغيل بعد قطع الإنترنت.
+- نقل المشاريع إلى Android Studio Desktop.
+
+اختبر على الأجهزة المتاحة فعليًا، وراعِ التوافق مع:
+
+- Samsung
+- Xiaomi
+- Redmi
+- Oppo
+- Realme
+- Android Tablets
+- الأجهزة محدودة الذاكرة
+
+سجّل ما تم اختباره فعليًا، وما يحتاج إلى جهاز حقيقي.
+
+══════════════════════════════════════
+21. قواعد التنفيذ والجودة
+══════════════════════════════════════
+
+- لا تكتفِ بكتابة خطة.
+- ابدأ بالفحص ثم نفّذ التعديلات الفعلية.
+- لا تستبدل المشروع بتطبيق جديد مبسط.
+- حافظ على الوظائف والإضافات السابقة.
+- لا تضع أزرارًا بدون وظائف.
+- لا تستخدم بيانات وهمية لإظهار نجاح العمليات.
+- لا تدّعِ نجاح اختبار لم يتم تنفيذه.
+- لا تخفِ الأخطاء البرمجية.
+- عالج الأسباب الجذرية للمشكلات.
+- حافظ على جودة الكود وقابلية الصيانة.
+- قسم العمل إلى مراحل قابلة للبناء والاختبار.
+- نفذ Build بعد كل مرحلة رئيسية.
+- احتفظ بنسخة مستقرة قابلة للرجوع إليها.
+- لا تتوقف عند أول خطأ.
+- ابحث عن حلول فعلية وبدائل متوافقة.
+- استمر في تنفيذ المهام المستقلة عند وجود عائق.
+- لا تطلب مني الموافقة على كل تعديل اعتيادي.
+- اطلب الموافقة قبل الحذف النهائي أو التغييرات
+  التي قد تؤدي إلى فقدان البيانات.
+
+أنشئ داخل المشروع الملفات التالية:
+
+PROJECT_AUDIT.md
+ANDROID_STUDIO_PARITY.md
+IMPLEMENTATION_PLAN.md
+FEATURE_CHECKLIST.md
+STORAGE_ANALYSIS.md
+OFFLINE_DEPENDENCIES.md
+TEST_RESULTS.md
+KNOWN_LIMITATIONS.md
+CHANGELOG.md
+
+حدّث هذه الملفات باستمرار حتى لا تضيع المتطلبات
+عند الانتقال بين مراحل العمل أو المحادثات.
+
+══════════════════════════════════════
+22. المخرجات النهائية
+══════════════════════════════════════
+
+أريد في النهاية:
+
+1. المشروع كاملًا بعد التعديل.
+2. ملف APK قابل للتثبيت والتجربة.
+3. نسخة Source Code مضغوطة ونظيفة.
+4. تقرير مقارنة مع Android Studio.
+5. تقرير اختبارات الوظائف.
+6. تقرير الحجم قبل التحسين وبعده.
+7. قائمة المكتبات المدعومة.
+8. قائمة الوظائف التي تعمل دون إنترنت.
+9. قائمة القيود المتبقية.
+10. صور فعلية للواجهات الجديدة.
+11. مشاريع الاختبار.
+12. تعليمات بناء التطبيق وتشغيله وتحديثه.
+
+أعطِ الأولوية للجودة والاستقرار والدقة والتوافق
+والتجربة التعليمية.
+
+خذ الوقت اللازم لتنفيذ المشروع بإتقان، ولا تختصر
+المتطلبات بسبب كثرتها.
+
+ابدأ الآن بفحص المشروع الحالي كاملًا، ثم نفذ مراحل
+التطوير والتحسين والاختبار، واستمر حتى إنجاز جميع
+المتطلبات الممكنة تقنيًا مع توثيق أي عائق حقيقي.

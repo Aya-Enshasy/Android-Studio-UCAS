@@ -1,0 +1,145 @@
+{
+  "baseAppVersion": "26.49",
+  "addons": [
+    {
+      "summary": "Edits Android XML layouts by dragging views.",
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "origin": "appdevforall",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/layout-editor-night.png",
+      "description": "A visual editor for Android XML layouts. Drag a view onto the canvas and the editor writes the XML for you.",
+      "type": "plugin",
+      "addonId": "org.appdevforall.codeonthego.layouteditor",
+      "version": "1.0.0",
+      "tags": [
+        "layout",
+        "ui",
+        "xml"
+      ],
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Layout-Editor",
+      "license": "AGPL-3.0-or-later",
+      "download": {
+        "sha256": "dae21b0b9f045e01a79419b89bf2a9eab3c0ed57ce8488efc1892868821295bd",
+        "size": 9141762,
+        "url": "https://addons.appdevforall.org/dl/layout-editor.cgp"
+      },
+      "name": "Layout Editor",
+      "sourceTarball": {
+        "sha256": "f2aa8cc21ee6a0f6d918064261ce8512d72c9862a9990da85295cf49e8608da9",
+        "size": 1801044,
+        "url": "https://addons.appdevforall.org/src/layout-editor-src.tar.gz"
+      },
+      "minAppVersion": "",
+      "pageUrl": "https://addons.appdevforall.org/p/layout-editor.html",
+      "iconUrl": "https://addons.appdevforall.org/p/layout-editor.png",
+      "slug": "layout-editor"
+    },
+    {
+      "summary": "Renders Compose preview functions on the device.",
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "origin": "appdevforall",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/jetpack-compose-preview-night.png",
+      "description": "Draws a Jetpack Compose @Preview function without building and running the whole app, so you see a layout change quickly.",
+      "type": "plugin",
+      "addonId": "org.appdevforall.composepreview",
+      "version": "1.0.0",
+      "tags": [
+        "compose",
+        "preview",
+        "ui"
+      ],
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/Jetpack-Compose-Preview",
+      "license": "AGPL-3.0-or-later",
+      "download": {
+        "sha256": "5394efc096f4e111cfbf5016b7f85ac26b636855adc7841d383f6c83df0b4d44",
+        "size": 30201839,
+        "url": "https://addons.appdevforall.org/dl/jetpack-compose-preview.cgp"
+      },
+      "name": "Jetpack Compose Preview",
+      "sourceTarball": {
+        "sha256": "82eba9a187198c72fbe95f476f78709386fc8b09f9962b8db919fe79ab10e3f3",
+        "size": 21648479,
+        "url": "https://addons.appdevforall.org/src/jetpack-compose-preview-src.tar.gz"
+      },
+      "minAppVersion": "",
+      "pageUrl": "https://addons.appdevforall.org/p/jetpack-compose-preview.html",
+      "iconUrl": "https://addons.appdevforall.org/p/jetpack-compose-preview.png",
+      "slug": "jetpack-compose-preview"
+    },
+    {
+      "summary": "Runs Java and Kotlin programs, with a main-class picker and program arguments.",
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "origin": "appdevforall",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/jvm-tools-night.png",
+      "description": "Compiles a folder of Java and Kotlin files on the device and runs the main class you choose, with the arguments you give it. Output appears in Build Output. Adds a Java/Kotlin Program template.",
+      "type": "plugin",
+      "addonId": "com.appdevforall.jvm.plugin",
+      "version": "1.0.0",
+      "tags": [
+        "java",
+        "kotlin",
+        "templates"
+      ],
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/JVM-Tools",
+      "license": "AGPL-3.0-or-later",
+      "download": {
+        "sha256": "6170cdcb010c09458068476859ad815d225ed0eb7a5d6e35d59a75f05861179a",
+        "size": 1090157,
+        "url": "https://addons.appdevforall.org/dl/jvm-tools.cgp"
+      },
+      "name": "JVM Tools",
+      "sourceTarball": {
+        "sha256": "693d25a7fcbd3124dab78f8c4c78e2802a3be4cafbb460fe56bceab4c5221c9c",
+        "size": 551673,
+        "url": "https://addons.appdevforall.org/src/jvm-tools-src.tar.gz"
+      },
+      "minAppVersion": "26.37",
+      "pageUrl": "https://addons.appdevforall.org/p/jvm-tools.html",
+      "iconUrl": "https://addons.appdevforall.org/p/jvm-tools.png",
+      "slug": "jvm-tools"
+    },
+    {
+      "summary": "Inspects the structure of an APK file inside the editor.",
+      "author": {
+        "name": "App Dev For All",
+        "url": "https://www.appdevforall.org"
+      },
+      "origin": "appdevforall",
+      "iconDarkUrl": "https://addons.appdevforall.org/p/apk-analyzer-night.png",
+      "description": "Opens an APK and shows what is inside it: the manifest, the resources, the DEX classes, and the signing information. You do not need a desktop tool to look into a build.",
+      "type": "plugin",
+      "addonId": "com.example.apkanalyzer",
+      "version": "1.0.0",
+      "tags": [
+        "apk",
+        "analysis",
+        "build"
+      ],
+      "sourceUrl": "https://github.com/appdevforall/plugin-examples/tree/main/plugins/APK-Analyzer",
+      "license": "AGPL-3.0-or-later",
+      "download": {
+        "sha256": "d9e46565ff4ae48ad6392ac59a2a8e8f85e92ee076edacc7cf41999b409a98a0",
+        "size": 4544827,
+        "url": "https://addons.appdevforall.org/dl/apk-analyzer.cgp"
+      },
+      "name": "APK Analyzer",
+      "sourceTarball": {
+        "sha256": "b5c06371431bcbd6a43a7f033fe7e333f5cddfe69255df71fae8365829daae50",
+        "size": 523228,
+        "url": "https://addons.appdevforall.org/src/apk-analyzer-src.tar.gz"
+      },
+      "minAppVersion": "",
+      "pageUrl": "https://addons.appdevforall.org/p/apk-analyzer.html",
+      "iconUrl": "https://addons.appdevforall.org/p/apk-analyzer.png",
+      "slug": "apk-analyzer"
+    }
+  ]
+}

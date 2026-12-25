@@ -1,0 +1,8 @@
+layout-editor.cgp 1.0.0 dae21b0b9f045e01a79419b89bf2a9eab3c0ed57ce8488efc1892868821295bd
+layout-editor-src.tar.gz 1.0.0 f2aa8cc21ee6a0f6d918064261ce8512d72c9862a9990da85295cf49e8608da9
+jetpack-compose-preview.cgp 1.0.0 5394efc096f4e111cfbf5016b7f85ac26b636855adc7841d383f6c83df0b4d44
+jetpack-compose-preview-src.tar.gz 1.0.0 82eba9a187198c72fbe95f476f78709386fc8b09f9962b8db919fe79ab10e3f3
+jvm-tools.cgp 1.0.0 6170cdcb010c09458068476859ad815d225ed0eb7a5d6e35d59a75f05861179a
+jvm-tools-src.tar.gz 1.0.0 693d25a7fcbd3124dab78f8c4c78e2802a3be4cafbb460fe56bceab4c5221c9c
+apk-analyzer.cgp 1.0.0 d9e46565ff4ae48ad6392ac59a2a8e8f85e92ee076edacc7cf41999b409a98a0
+apk-analyzer-src.tar.gz 1.0.0 b5c06371431bcbd6a43a7f033fe7e333f5cddfe69255df71fae8365829daae50

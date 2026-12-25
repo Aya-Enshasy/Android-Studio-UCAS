@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<item name="ucas_launcher" type="drawable">@drawable/ucas_logo</item>
+    <string name="ucas_disclosure">Independent UCAS educational edition based on Code on the Go and AndroidIDE. This application is not published or endorsed by Google.</string>
+    <string name="ucas_retry">Retry</string>
+    <string name="ucas_details">View Details</string>
+    <string name="ucas_pin">Pin Project</string>
+    <string name="ucas_unpin">Unpin Project</string>
+    <string name="ucas_forget">Remove from Recent Projects</string>
+    <string name="ucas_import">Open ZIP Project</string>
+    <string name="ucas_export">Export Project ZIP</string>
+    <string name="ucas_plugins">Plugins</string>
+    <string name="ucas_environment">Manage Environment</string>
+    <string name="ucas_sdk">SDK Manager • Installed</string>
+</resources>

@@ -1,0 +1,8 @@
+assets/*.zip filter=lfs diff=lfs merge=lfs -text
+assets/*.cgt filter=lfs diff=lfs merge=lfs -text
+assets/*.db filter=lfs diff=lfs merge=lfs -text
+*.cgp filter=lfs diff=lfs merge=lfs -text
+ucas-third-party/*.zip filter=lfs diff=lfs merge=lfs -text
+*.zip.br filter=lfs diff=lfs merge=lfs -text
+assets/*.jar filter=lfs diff=lfs merge=lfs -text
+assets/release/**/*.zip.br filter=lfs diff=lfs merge=lfs -text

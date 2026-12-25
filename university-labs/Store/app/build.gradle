@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application' version '8.8.2'
+}
+android {
+    namespace 'edu.ucas.store'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'edu.ucas.store'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    
+}
+dependencies {
+    implementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.11.0'
+    implementation 'androidx.activity:activity:1.10.1'
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+}

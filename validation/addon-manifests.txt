@@ -1,0 +1,159 @@
+Package apk-analyzer.cgp
+package: name='com.example.sampleplugin' versionCode='1' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'26'
+targetSdkVersion:'36'
+application-label:'APK Viewer'
+>     A: http://schemas.android.com/apk/res/android:versionCode(0x0101021b)=1
+>     A: http://schemas.android.com/apk/res/android:versionName(0x0101021c)="1.0.0" (Raw: "1.0.0")
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersion(0x01010572)=36
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersionCodename(0x01010573)="16" (Raw: "16")
+>     A: package="com.example.sampleplugin" (Raw: "com.example.sampleplugin")
+>     A: platformBuildVersionCode=36
+>     A: platformBuildVersionName=16
+        E: uses-sdk (line=7)
+>         A: http://schemas.android.com/apk/res/android:minSdkVersion(0x0101020c)=26
+>         A: http://schemas.android.com/apk/res/android:targetSdkVersion(0x01010270)=36
+        E: permission (line=11)
+>         A: http://schemas.android.com/apk/res/android:name(0x01010003)="com.example.sampleplugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.example.sampleplugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+          A: http://schemas.android.com/apk/res/android:protectionLevel(0x01010009)=0x00000002
+>         A: http://schemas.android.com/apk/res/android:name(0x01010003)="com.example.sampleplugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" (Raw: "com.example.sampleplugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION")
+        E: application (line=17)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.id" (Raw: "plugin.id")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.example.apkanalyzer" (Raw: "com.example.apkanalyzer")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.name" (Raw: "plugin.name")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="APK Analyzer" (Raw: "APK Analyzer")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.version" (Raw: "plugin.version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="1.0.0-release.20261202030904" (Raw: "1.0.0-release.20261202030904")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.description" (Raw: "plugin.description")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="See a structural analysis of your APK." (Raw: "See a structural analysis of your APK.")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.author" (Raw: "plugin.author")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="App Dev for All" (Raw: "App Dev for All")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.min_ide_version" (Raw: "plugin.min_ide_version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="1.0.0" (Raw: "1.0.0")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.permissions" (Raw: "plugin.permissions")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="filesystem.read,filesystem.write,project.structure" (Raw: "filesystem.read,filesystem.write,project.structure")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.main_class" (Raw: "plugin.main_class")
+>             A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.example.sampleplugin.ApkAnalyzer" (Raw: "com.example.sampleplugin.ApkAnalyzer")
+            E: meta-data (line=48)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.sidebar_items" (Raw: "plugin.sidebar_items")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)=1
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_day" (Raw: "plugin.icon_day")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_day.png" (Raw: "assets/icon_day.png")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_night" (Raw: "plugin.icon_night")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_night.png" (Raw: "assets/icon_night.png")
+>             A: http://schemas.android.com/apk/res/android:authorities(0x01010018)="com.example.sampleplugin.androidx-startup" (Raw: "com.example.sampleplugin.androidx-startup")
+                E: meta-data (line=64)
+Package jetpack-compose-preview.cgp
+package: name='org.appdevforall.composepreview' versionCode='1' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'26'
+targetSdkVersion:'36'
+application-label:'Compose Preview'
+>     A: http://schemas.android.com/apk/res/android:versionCode(0x0101021b)=1
+>     A: http://schemas.android.com/apk/res/android:versionName(0x0101021c)="1.0.0" (Raw: "1.0.0")
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersion(0x01010572)=36
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersionCodename(0x01010573)="16" (Raw: "16")
+      A: package="org.appdevforall.composepreview" (Raw: "org.appdevforall.composepreview")
+>     A: platformBuildVersionCode=36
+>     A: platformBuildVersionName=16
+        E: uses-sdk (line=7)
+>         A: http://schemas.android.com/apk/res/android:minSdkVersion(0x0101020c)=26
+>         A: http://schemas.android.com/apk/res/android:targetSdkVersion(0x01010270)=36
+        E: permission (line=11)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.id" (Raw: "plugin.id")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="org.appdevforall.composepreview" (Raw: "org.appdevforall.composepreview")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.name" (Raw: "plugin.name")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="Jetpack Compose Preview" (Raw: "Jetpack Compose Preview")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.version" (Raw: "plugin.version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="1.0.0-release.20261202030904" (Raw: "1.0.0-release.20261202030904")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.description" (Raw: "plugin.description")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="Render Jetpack Compose @Preview composables on-device." (Raw: "Render Jetpack Compose @Preview composables on-device.")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.author" (Raw: "plugin.author")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="App Dev for All" (Raw: "App Dev for All")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.min_ide_version" (Raw: "plugin.min_ide_version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="1.0.0" (Raw: "1.0.0")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.permissions" (Raw: "plugin.permissions")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="filesystem.read,filesystem.write,project.structure,native.code" (Raw: "filesystem.read,filesystem.write,project.structure,native.code")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.main_class" (Raw: "plugin.main_class")
+>             A: http://schemas.android.com/apk/res/android:value(0x01010024)="org.appdevforall.composepreview.ComposePreviewPlugin" (Raw: "org.appdevforall.composepreview.ComposePreviewPlugin")
+            E: meta-data (line=46)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_day" (Raw: "plugin.icon_day")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_day.png" (Raw: "assets/icon_day.png")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_night" (Raw: "plugin.icon_night")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_night.png" (Raw: "assets/icon_night.png")
+Package jvm-tools.cgp
+package: name='com.appdevforall.jvm.plugin' versionCode='1' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'26'
+targetSdkVersion:'36'
+application-label:'JVM Tools'
+>     A: http://schemas.android.com/apk/res/android:versionCode(0x0101021b)=1
+>     A: http://schemas.android.com/apk/res/android:versionName(0x0101021c)="1.0.0" (Raw: "1.0.0")
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersion(0x01010572)=36
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersionCodename(0x01010573)="16" (Raw: "16")
+>     A: package="com.appdevforall.jvm.plugin" (Raw: "com.appdevforall.jvm.plugin")
+>     A: platformBuildVersionCode=36
+>     A: platformBuildVersionName=16
+        E: uses-sdk (line=7)
+>         A: http://schemas.android.com/apk/res/android:minSdkVersion(0x0101020c)=26
+>         A: http://schemas.android.com/apk/res/android:targetSdkVersion(0x01010270)=36
+        E: application (line=11)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.id" (Raw: "plugin.id")
+>             A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.appdevforall.jvm.plugin" (Raw: "com.appdevforall.jvm.plugin")
+            E: meta-data (line=18)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.name" (Raw: "plugin.name")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="JVM Tools" (Raw: "JVM Tools")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.version" (Raw: "plugin.version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="1.0.0-release.20261202030904" (Raw: "1.0.0-release.20261202030904")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.description" (Raw: "plugin.description")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="Runs Java and Kotlin programs on the device JVM. Open a folder of .java or .kt files, choose the main class and program arguments, and tap Run to compile the project and see its output in Build Output. Adds a Java/Kotlin Program template." (Raw: "Runs Java and Kotlin programs on the device JVM. Open a folder of .java or .kt files, choose the main class and program arguments, and tap Run to compile the project and see its output in Build Output. Adds a Java/Kotlin Program template.")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.author" (Raw: "plugin.author")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="App Dev For All" (Raw: "App Dev For All")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.min_ide_version" (Raw: "plugin.min_ide_version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)=26.37
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.max_ide_version" (Raw: "plugin.max_ide_version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)=26.99
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.permissions" (Raw: "plugin.permissions")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="filesystem.read,filesystem.write,system.commands,project.structure" (Raw: "filesystem.read,filesystem.write,system.commands,project.structure")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.main_class" (Raw: "plugin.main_class")
+>             A: http://schemas.android.com/apk/res/android:value(0x01010024)="com.appdevforall.jvm.plugin.JvmToolsPlugin" (Raw: "com.appdevforall.jvm.plugin.JvmToolsPlugin")
+            E: meta-data (line=42)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_day" (Raw: "plugin.icon_day")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_day.png" (Raw: "assets/icon_day.png")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_night" (Raw: "plugin.icon_night")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_night.png" (Raw: "assets/icon_night.png")
+Package layout-editor.cgp
+package: name='org.appdevforall.codeonthego.layouteditor' versionCode='1' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'26'
+targetSdkVersion:'36'
+application-label:'Layout Editor'
+>     A: http://schemas.android.com/apk/res/android:versionCode(0x0101021b)=1
+>     A: http://schemas.android.com/apk/res/android:versionName(0x0101021c)="1.0.0" (Raw: "1.0.0")
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersion(0x01010572)=36
+>     A: http://schemas.android.com/apk/res/android:compileSdkVersionCodename(0x01010573)="16" (Raw: "16")
+      A: package="org.appdevforall.codeonthego.layouteditor" (Raw: "org.appdevforall.codeonthego.layouteditor")
+>     A: platformBuildVersionCode=36
+>     A: platformBuildVersionName=16
+        E: uses-sdk (line=7)
+>         A: http://schemas.android.com/apk/res/android:minSdkVersion(0x0101020c)=26
+>         A: http://schemas.android.com/apk/res/android:targetSdkVersion(0x01010270)=36
+        E: queries (line=11)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.id" (Raw: "plugin.id")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="org.appdevforall.codeonthego.layouteditor" (Raw: "org.appdevforall.codeonthego.layouteditor")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.name" (Raw: "plugin.name")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="Layout Editor" (Raw: "Layout Editor")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.version" (Raw: "plugin.version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="1.0.0-release.20261202030904" (Raw: "1.0.0-release.20261202030904")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.description" (Raw: "plugin.description")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="Visual editor for Android XML layouts." (Raw: "Visual editor for Android XML layouts.")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.author" (Raw: "plugin.author")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="App Dev for All" (Raw: "App Dev for All")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.min_ide_version" (Raw: "plugin.min_ide_version")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="1.0.0" (Raw: "1.0.0")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.permissions" (Raw: "plugin.permissions")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="filesystem.read,filesystem.write,project.structure" (Raw: "filesystem.read,filesystem.write,project.structure")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.main_class" (Raw: "plugin.main_class")
+>             A: http://schemas.android.com/apk/res/android:value(0x01010024)="org.appdevforall.codeonthego.layouteditor.LayoutEditorPlugin" (Raw: "org.appdevforall.codeonthego.layouteditor.LayoutEditorPlugin")
+            E: meta-data (line=55)
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_day" (Raw: "plugin.icon_day")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_day.png" (Raw: "assets/icon_day.png")
+>             A: http://schemas.android.com/apk/res/android:name(0x01010003)="plugin.icon_night" (Raw: "plugin.icon_night")
+              A: http://schemas.android.com/apk/res/android:value(0x01010024)="assets/icon_night.png" (Raw: "assets/icon_night.png")
